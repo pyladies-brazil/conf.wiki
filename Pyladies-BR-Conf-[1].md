@@ -1,3 +1,7 @@
+# O Evento 
+
+16 de outubro, IMD, Natal, RN.
+
 # Dados
 
 [x] inscritas
